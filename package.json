@@ -1,0 +1,9 @@
+{
+  "name": "ranzz-bot",
+  "version": "1.0.0",
+  "description": "RANZZ BOT - WhatsApp Assistant",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  }
+}
